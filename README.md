@@ -1,7 +1,7 @@
 # Stable Diffusion Extension - Digital Mastering Suite
 
 Post-processing grade applied to every generated image, after the inpaint
-composite. Works on Forge, reForge and Forge Classic (Neo). 58 look presets in eight groups,
+composite. Works on Forge, reForge and Forge Classic (Neo). 78 look presets in eight groups,
 each with an icon and a one-line description. Grade only: camera traits such as vignette
 and grain are in Optical Realism (see below).
 
@@ -102,6 +102,12 @@ Complete looks, from the first extension to the last.
 | Garden storybook portrait | Gentle | Swirly Vintage Portrait | Auteur: Pastel Symmetry |
 | Nature up close | Standard | Macro Close-up | Natural: HDR Detail |
 | Digital breakdown | Repair Only | Glitch Art | Splash: Neon Blue |
+| Dramatic low-key portrait | Natural | Portrait 85mm f/1.8 | Portrait: Low-Key |
+| Lamp-lit boudoir | Keep the Mood | Pro-Mist Cinema | Portrait: Boudoir Warm |
+| Night city on tungsten film | Keep the Mood | Night City Glow | Film: Tungsten 800 |
+| Candle-lit dinner | Keep the Mood | Cathedral Light | Mood: Candlelight |
+| Misty dawn | Keep the Mood | Foggy Morning | Mood: Foggy Morning |
+| Frontier western | Standard | Anamorphic Flare | Cinema: Bronze Western |
 
 ### Partners for every camera
 
@@ -111,30 +117,30 @@ Digital Mastering preset appears at least once.
 
 | Optical Realism | Digital Mastering | Auto Color Corrector |
 |---|---|---|
-| Subtle Real Camera | Natural: Clean Polish · Natural: Crisp Clear · Film: Travel Ektar · Cinema: Day for Night | Natural |
-| Portrait 85mm f/1.8 | Portrait: Studio Skin · Portrait: Golden Skin · Film: Portra Golden · Splash: Subject in Colour | Natural |
-| Portrait f/1.2 Dreamy | Portrait: Soft Glamour · Mood: Lavender Dusk · Auteur: Pastel Symmetry · Film: Portra Golden | Gentle |
+| Subtle Real Camera | Natural: Clean Polish · Natural: Crisp Clear · Film: Travel Ektar · Cinema: Day for Night · Natural: Night Clean · Natural: Food Warm | Natural |
+| Portrait 85mm f/1.8 | Portrait: Studio Skin · Portrait: Golden Skin · Film: Portra Golden · Splash: Subject in Colour · Portrait: Low-Key · Portrait: Porcelain | Natural |
+| Portrait f/1.2 Dreamy | Portrait: Soft Glamour · Mood: Lavender Dusk · Auteur: Pastel Symmetry · Film: Portra Golden · Portrait: Boudoir Warm | Gentle |
 | Street 35mm f/5.6 | Natural: Vivid Pop · Film: Kodachrome · Auteur: Matte Street · Film: Cool Slide Stock · Splash: Golden Yellow · Splash: Red Accent | Standard |
-| Macro Close-up | Natural: HDR Detail · Film: Emerald · Film: Velvia · Natural: Vivid Pop | Standard |
-| Vintage Lens | Film: Faded Vintage · Film: Instant Photo · B&W: Sepia · Auteur: Hong Kong 90s | Gentle |
-| Film Camera 35mm | Film: Portra Golden · Film: Olive Signature · Film: Kodachrome · Film: Travel Ektar · Auteur: Mood for Love | Natural |
-| Heavy Film Grain | B&W: Classic Silver · B&W: Hard Noir · Film: Bleach Bypass · Auteur: Nordic Noir | Standard |
+| Macro Close-up | Natural: HDR Detail · Film: Emerald · Film: Velvia · Natural: Vivid Pop · Splash: Emerald Green · Splash: Pink Bloom | Standard |
+| Vintage Lens | Film: Faded Vintage · Film: Instant Photo · B&W: Sepia · Auteur: Hong Kong 90s · B&W: Cyanotype | Gentle |
+| Film Camera 35mm | Film: Portra Golden · Film: Olive Signature · Film: Kodachrome · Film: Travel Ektar · Auteur: Mood for Love · Film: Superia Green · Film: Summer Gold · Film: Pastel Negative | Natural |
+| Heavy Film Grain | B&W: Classic Silver · B&W: Hard Noir · Film: Bleach Bypass · Auteur: Nordic Noir · B&W: Selenium · B&W: Soft Matte | Standard |
 | Pro-Mist Cinema | Cinema: Teal & Orange · Auteur: Mood for Love · Auteur: 2046 · Auteur: Golden Anamorphic | Keep the Mood |
-| Anamorphic Flare | Cinema: Blockbuster · Cinema: Desert Heat · Auteur: Golden Anamorphic · Cinema: Teal & Orange | Standard |
-| Night City Glow | Auteur: Chungking Neon · Mood: Cyberpunk Neon · Film: Red Neon Night · Auteur: Saigon Rain | Keep the Mood |
-| Landscape Aerial Haze | Film: Velvia · Mood: Golden Hour · Mood: Autumn Warmth · B&W: Infrared · Cinema: Day for Night | Standard |
-| Foggy Morning | Natural: Soft Matte · Mood: Blue Hour · Auteur: Nordic Noir · Mood: Arctic Cold | Keep the Mood |
+| Anamorphic Flare | Cinema: Blockbuster · Cinema: Desert Heat · Auteur: Golden Anamorphic · Cinema: Teal & Orange · Cinema: Bronze Western | Standard |
+| Night City Glow | Auteur: Chungking Neon · Mood: Cyberpunk Neon · Film: Red Neon Night · Auteur: Saigon Rain · Film: Tungsten 800 | Keep the Mood |
+| Landscape Aerial Haze | Film: Velvia · Mood: Golden Hour · Mood: Autumn Warmth · B&W: Infrared · Cinema: Day for Night · Mood: Tropical Summer | Standard |
+| Foggy Morning | Mood: Foggy Morning · Natural: Soft Matte · Mood: Blue Hour · Auteur: Nordic Noir · Mood: Arctic Cold | Keep the Mood |
 | Backlit Rim Light | Mood: Golden Hour · Portrait: Golden Skin · Auteur: Golden Anamorphic · Mood: Lavender Dusk | Keep the Mood |
 | Dusty Night Film | Cinema: Dusty Night · Cinema: Neo-Noir Blue · Cinema: Moody Dark · Auteur: Fallen Angels | Keep the Mood |
 | Digital Flash | Mood: Flash Snapshot · Film: Cross Process · Natural: Vivid Pop | Natural |
 | Anamorphic Night | Cinema: Neo-Noir Blue · Auteur: Saigon Rain · Cinema: Digital Green · Auteur: 2046 | Keep the Mood |
 | Star Filter Night | Auteur: Happy Together · Mood: Blue Hour · Film: Tungsten Amber | Keep the Mood |
-| Cathedral Light | Film: Tungsten Amber · Cinema: Moody Dark · Auteur: Sickly Thriller · B&W: Classic Silver | Keep the Mood |
+| Cathedral Light | Film: Tungsten Amber · Cinema: Moody Dark · Auteur: Sickly Thriller · B&W: Classic Silver · Mood: Candlelight | Keep the Mood |
 | Miniature World | Mood: Anime Vivid · Natural: Vivid Pop · Auteur: Pastel Symmetry · Film: Kodachrome | Standard |
 | Swirly Vintage Portrait | Auteur: Pastel Symmetry · Film: Emerald · Film: Olive Signature · Mood: Autumn Warmth | Gentle |
-| Soap Bubble Bokeh | Film: Velvia · Mood: Golden Hour · Portrait: Soft Glamour | Gentle |
+| Soap Bubble Bokeh | Film: Velvia · Mood: Golden Hour · Portrait: Soft Glamour · Mood: Vaporwave | Gentle |
 | VHS Home Video | Film: Instant Photo · Film: Faded Vintage · Auteur: Hong Kong 90s | Repair Only |
-| CRT Screen | Cinema: Digital Green · Mood: Cyberpunk Neon · B&W: Hard Noir | Repair Only |
+| CRT Screen | Cinema: Digital Green · Mood: Cyberpunk Neon · B&W: Hard Noir · Cinema: Clinical Cold | Repair Only |
 | Hexagon Night Bokeh | Mood: Cyberpunk Neon · Auteur: Happy Together · Film: Red Neon Night · Auteur: Chungking Neon | Keep the Mood |
 | Glitch Art | Splash: Neon Blue · Mood: Cyberpunk Neon · Cinema: Digital Green | Repair Only |
 | Retro Glass | Portrait: Editorial Crisp · Film: Portra Golden · Auteur: Matte Street · Film: Faded Vintage | Natural |
@@ -172,6 +178,11 @@ Stock*, *Faded Vintage* (a matte fade curve), *Bleach Bypass*, *Cross Process*
 white and skies black through the infrared filter; *Natural: Crisp Clear*
 takes haze out with dehaze before a light polish.
 
+Everyday and experimental film: *Superia Green* (cool consumer film, green-teal
+shadows), *Summer Gold* (warm yellow drugstore film), *Tungsten 800* (tungsten
+film shot at night: cyan streets, warm lamps; add halation in Optical Realism)
+and *Pastel Negative* (overexposed negative, airy pastels).
+
 ## HSL, colour wheels, black & white
 
 - **HSL**: hue (up to 30°), saturation and lightness for eight colours, split
@@ -180,10 +191,12 @@ takes haze out with dehaze before a light polish.
 - **Colour wheels**: lift, gamma and gain as round wheels, as on a grading
   panel. Drag the dot: its direction is the colour, its distance from the
   centre the amount; double-click clears. A level slider sits under each wheel.
-  Split toning cannot tint the midtones; the gamma wheel can.
+  Split toning cannot tint the midtones; the gamma wheel can. *Mood: Candlelight*
+  and *Mood: Vaporwave* use the lift and gain wheels.
 - **Black & white**: monochrome through a filter as on B&W film (neutral, red,
   orange, yellow, green, blue, infrared). The B&W presets use it: yellow for
-  Classic Silver, red for Hard Noir.
+  Classic Silver, red for Hard Noir, orange for Selenium, blue for Cyanotype,
+  green for Soft Matte.
 - **Dehaze** (dark-channel method), **tone curves** (Film S, Soft S, Strong S,
   Matte fade, Crushed blacks, Bright mids, Low contrast, Cross process) and
   **skin smoothing** (frequency separation on detected skin, edges kept) round
@@ -254,7 +267,7 @@ long it took.
 scripts/digital_mastering.py   UI + host hooks, built from the control table
 lib_dm/controls.py             every control, declared once (UI, presets, PNG info)
 lib_dm/gpu.py                  GPU or CPU: checks free VRAM, asks Forge to make room
-lib_dm/presets.py              the 58 looks, each listing only what it changes
+lib_dm/presets.py              the 78 looks, each listing only what it changes
 lib_dm/layout.py               tabs, sections and guide texts
 lib_dm/pipeline.py             the chain, in order, skipping inactive stages
 lib_dm/ops.py                  the image operations, pure torch
