@@ -5,6 +5,8 @@ composite. Works on Forge, reForge and Forge Classic (Neo). 78 look presets in e
 each with an icon and a one-line description. Grade only: camera traits such as vignette
 and grain are in Optical Realism (see below).
 
+<img src="docs/panel.webp" width="560" alt="The Digital Mastering panel: the preset carousel and the Color tab">
+
 ![Preset reference](preset_reference.jpg)
 
 ## Layout
@@ -184,6 +186,8 @@ film shot at night: cyan streets, warm lamps; add halation in Optical Realism)
 and *Pastel Negative* (overexposed negative, airy pastels).
 
 ## HSL, colour wheels, black & white
+
+<img src="docs/wheels.webp" width="560" alt="The lift, gamma and gain colour wheels">
 
 - **HSL**: hue (up to 30°), saturation and lightness for eight colours, split
   smoothly between neighbouring bands; greys are never touched. The Film presets
