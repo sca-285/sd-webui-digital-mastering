@@ -6,14 +6,14 @@ import traceback
 import zlib
 
 import gradio as gr
-from modules import devices, script_callbacks, scripts, shared
+from modules import devices, script_callbacks, scripts, scripts_postprocessing, shared
 from modules.ui_components import InputAccordion
 
 EXTENSION_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if EXTENSION_ROOT not in sys.path:
     sys.path.insert(0, EXTENSION_ROOT)
 
-from lib_dm import gpu, lut, overlay, segment, xyz  # noqa: E402
+from lib_dm import extras, gpu, lut, overlay, segment, xyz  # noqa: E402
 from lib_dm.controls import (  # noqa: E402
     BY_NAME, GROUP_OF, INFOTEXT_KEY, LOCAL_ONLY, NAMES, coerce, from_infotext, settings, to_infotext,
 )
@@ -95,7 +95,9 @@ class Script(scripts.Script):
         return scripts.AlwaysVisible
 
     def ui(self, is_img2img):
-        tab = "img2img" if is_img2img else "txt2img"
+        return self.panel("img2img" if is_img2img else "txt2img")
+
+    def panel(self, tab):
         comps = {}
 
         def add(name):
@@ -298,3 +300,25 @@ class Script(scripts.Script):
         lut.clear_cache()
         overlay.clear_cache()
         devices.torch_gc()
+
+
+class DigitalMasteringExtras(scripts_postprocessing.ScriptPostprocessing):
+    """The panel in the Extras tab, for pictures that are already made."""
+    name = "Digital Mastering"
+    # After the upscalers (1000) and face restorers (2000, 3000), and in the
+    # family's own order: Auto Color Corrector, Living Skin, Optical Realism,
+    # Digital Mastering. Settings > Postprocessing can reorder or hide it.
+    order = 3140
+    extra_only = True    # reForge: do not offer it for txt2img, which has the panel
+
+    def ui(self):
+        self.script = Script()
+        return extras.controls(self.script.panel("extras"), ["enabled", *NAMES])
+
+    def process_firstpass(self, pp, enabled=False, **args):
+        if enabled:
+            extras.warn_if_applied(pp.image, INFOTEXT_KEY, self.name)
+
+    def process(self, pp, enabled=False, **args):
+        if enabled:
+            extras.run(self.script, pp, [enabled, *args.values()])

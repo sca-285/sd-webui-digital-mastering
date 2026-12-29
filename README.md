@@ -218,6 +218,20 @@ sharpened. The size-changing output steps follow Intensity, which blends with
 the original at its own size. Dither is the last pixel step so that nothing
 amplifies it; letterbox, subtitle, watermark and border are drawn on top.
 
+## Extras tab
+
+The same panel, presets and sliders are also in **Extras**, for pictures that are
+already made: a single image, a batch or a folder. Tick any combination of this
+extension and Auto Color Corrector, Living Skin and Optical Realism there; whatever
+the click order, they run after the upscalers and face restorers as Auto Color
+Corrector, Living Skin, Optical Realism, Digital Mastering. The two panels are
+separate: ticking one in Extras changes nothing in txt2img. The settings used are
+written to the picture's `postprocessing` PNG info. A picture that already carries
+Digital Mastering in its PNG info gets a warning, since Extras would apply it a
+second time.
+
+**Settings > Postprocessing** can change the order or hide the panel from Extras.
+
 ## X/Y/Z plot
 
 Axes for the X/Y/Z plot script, under `[DM]`: Preset, Intensity, LUT, Overlay
@@ -282,6 +296,7 @@ lib_dm/lut.py                  .cube discovery and parsing
 lib_dm/overlay.py              overlay discovery, loading and fitting
 lib_dm/output.py               crop, resize, output sharpening, border, watermark
 lib_dm/xyz.py                  X/Y/Z plot axes
+lib_dm/extras.py               the panel in the Extras tab
 lib_dm/segment.py              SegFormer-B0 person mask
 lib_dm/reference.py            the folded preset reference
 lib_dm/carousel.py             the preset carousel (HTML)
